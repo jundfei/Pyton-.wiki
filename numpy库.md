@@ -183,3 +183,34 @@ im.save(“路径.jpg”) # 保存
 
 im = np.array(Image.open(“.jpg”).convert(‘L’)) # convert(‘L’)表示转为灰度图
 
+-------------------------------------
+
+2021年4月30日 17:11更
+
+# np.empty()
+
+语法如下：empty(shape, dtype, order)     shape:空数组的维度，例如：(2, 3)或者2
+
+#  File seek() 方法
+seek() 方法用于移动文件读取指针到指定位置
+
+语法：
+
+fileObject.seek(offset[, whence])
+
+offset -- 开始的偏移量，也就是代表需要移动偏移的字节数
+
+whence：可选，默认值为 0。给offset参数一个定义，表示要从哪个位置开始偏移；0代表从文件开头开始算起，1代表从当前位置开始算起，2代表从文件末尾算起。
+
+# enumerate() 函数
+
+用于将一个可遍历的数据对象(如列表、元组或字符串)组合为一个索引序列，同时列出数据和数据下标，一般用在 for 循环当中。
+
+语法：
+
+enumerate(sequence, [start=0])
+
+sequence -- 一个序列、迭代器或其他支持迭代对象。
+
+start -- 下标起始位置。
+
