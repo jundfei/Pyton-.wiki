@@ -21,6 +21,7 @@ print('Path20 = ',Path20)
 输入
 Path10 = homedevelopcode
 Path20 = home\develop\code
+
 -------------------------------
 Demo2
 import os
@@ -37,6 +38,7 @@ print ('Path20 = ',Path20)
 
 Path10 = /homedevelopcode
 Path20 = /home\develop\code
+
 -------------------------------
 Demo3
 import os
@@ -54,6 +56,7 @@ print ('Path20 = ',Path20)
 
 Path10 = home/developcode
 Path20 = /develop\code
+
 -------------------------------
 Demo4
 import os
